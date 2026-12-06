@@ -11,6 +11,7 @@ Fullstack developer working remotely. I build internal services with Python and 
 ### Pet projects
 
 - **[work-schedule](https://github.com/hodlroad/work-schedule)** · shift calendar for a 2-on, 2-off schedule in the browser. PWA, works offline and installs on a phone like an app. [Open the site](https://hodlroad.github.io/work-schedule/)
+- **[ArcholosMenu](https://github.com/hodlroad/ArcholosMenu)** · cheat menu for "The Chronicles of Myrtana: Archolos". Spawns any item, god mode, hero stats, time of day. Python, tkinter and a small C DLL. [Download](https://github.com/hodlroad/ArcholosMenu/releases/latest)
 
 ### Open source
 
@@ -41,6 +42,7 @@ Fullstack-разработчик, работаю удалённо. Пишу вн
 **Пет-проекты**
 
 - **[work-schedule](https://github.com/hodlroad/work-schedule)** · график работы 2/2 в браузере. PWA, работает офлайн, ставится на телефон как приложение. [Открыть сайт](https://hodlroad.github.io/work-schedule/)
+- **[ArcholosMenu](https://github.com/hodlroad/ArcholosMenu)** · чит-меню для «Хроник Миртаны: Архолос». Выдача любых предметов, бессмертие, прокачка героя, время суток. Python, tkinter и небольшая DLL на C. [Скачать](https://github.com/hodlroad/ArcholosMenu/releases/latest)
 
 **Вклад в open source**
 
